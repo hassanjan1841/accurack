@@ -1,0 +1,7 @@
+import{c as r,j as s,$ as d,a8 as h,a9 as n,ae as x,m as c,ag as m,ac as i}from"./index-t9881KYj.js";/**
+ * @license lucide-react v0.525.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const p=[["rect",{width:"14",height:"14",x:"8",y:"8",rx:"2",ry:"2",key:"17jyea"}],["path",{d:"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2",key:"zix9uf"}]],y=r("copy",p);function j({employee:t,onClose:o}){const{temporaryPassword:e,email:a}=t,l=async()=>{try{await navigator.clipboard.writeText(`Login: ${a}
+Password: ${e}`),i.success("Copied")}catch{i.error("Copying didn't work. Please select the text instead")}};return s.jsxs(d,{title:`Login of ${m(t)}`,onClose:o,children:[e?s.jsxs(s.Fragment,{children:[s.jsx("p",{className:"text-sm text-slate-600",children:"Give them this login yourself. The password is shown only now, and they can change it after they log in."}),s.jsxs(h,{className:"mt-4 rounded-lg bg-slate-50 p-4 font-medium",children:[s.jsx(n,{label:"Email",value:s.jsx(x,{children:a})}),s.jsx(n,{label:"Password",value:s.jsx("span",{className:"font-mono",children:e})})]})]}):s.jsxs("p",{className:"text-sm text-slate-600",children:["We sent the login to ",s.jsx("strong",{children:a}),"."]}),s.jsxs("div",{className:"mt-5 flex justify-end gap-2",children:[e&&s.jsx(c,{look:"secondary",icon:y,onClick:l,children:"Copy"}),s.jsx(c,{onClick:o,children:"Done"})]})]})}export{j as P};
