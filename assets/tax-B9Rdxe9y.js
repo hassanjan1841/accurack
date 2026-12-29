@@ -1,0 +1,1 @@
+function o(e){const t=Date.now();return new Date(e.effectiveFrom).getTime()<=t&&(!e.effectiveTo||new Date(e.effectiveTo).getTime()>=t)}const i=e=>e.assignments.filter(t=>t.entityType==="STORE");function f(e,t){const n=i(e);return!n.length||n.some(s=>s.entityId===t)}export{f as a,o as i,i as s};
