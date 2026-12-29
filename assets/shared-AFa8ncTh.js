@@ -1,0 +1,1 @@
+import{j as r,n as s,aa as n}from"./index-fhGeDzC-.js";function o({pieces:e,low:a}){return r.jsxs("span",{className:"inline-flex items-center gap-2 md:flex-row-reverse tabular-nums",children:[s(e),e<=0?r.jsx(n,{tone:"red",children:"Out"}):e<=a&&r.jsx(n,{tone:"amber",children:"Low"})]})}export{o as S};
